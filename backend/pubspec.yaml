@@ -1,0 +1,17 @@
+name: smart_village_backend
+description: Local JSON backend package for Smart Village.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.3
+  url_launcher: ^6.3.1
+
+flutter:
+  assets:
+    - data/smart_village_seed.json

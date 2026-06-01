@@ -1,0 +1,85 @@
+{
+  "users": [
+    {
+      "id": "admin-001",
+      "name": "Admin Smart Village",
+      "identityNumber": "ADMIN001",
+      "phoneNumber": "0812-0000-0001",
+      "account": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "user-001",
+      "name": "Warga Pringsewu",
+      "identityNumber": "1802000000000001",
+      "phoneNumber": "0812-3456-7890",
+      "account": "warga",
+      "password": "warga123",
+      "role": "citizen"
+    }
+  ],
+  "serviceStats": [
+    { "label": "Pengajuan", "value": "124" },
+    { "label": "Selesai", "value": "88" },
+    { "label": "Pengaduan", "value": "12" },
+    { "label": "Survey", "value": "43" }
+  ],
+  "population": { "male": 1720, "female": 1730, "family": 1120 },
+  "administration": [
+    {
+      "id": "adm-001",
+      "title": "Pengajuan Surat Online",
+      "description": "Domisili, keterangan usaha, pengantar SKCK, dan permohonan umum lainnya.",
+      "iconKey": "document"
+    },
+    {
+      "id": "adm-002",
+      "title": "Grafik Layanan",
+      "description": "Masuk 124, diproses 36, selesai 88 pada bulan ini.",
+      "iconKey": "chart"
+    },
+    {
+      "id": "adm-003",
+      "title": "Kontak",
+      "description": "Kantor Desa: 0729-123456, WhatsApp: 0812-3456-7890.",
+      "iconKey": "contact"
+    },
+    {
+      "id": "adm-004",
+      "title": "Info Administrasi",
+      "description": "Bawa KTP dan KK asli saat validasi dokumen di kantor.",
+      "iconKey": "info"
+    }
+  ],
+  "serviceCatalog": [
+    { "id": "srv-001", "title": "Surat Domisili", "iconKey": "document", "colorHex": "0xFF0F8B8D" },
+    { "id": "srv-002", "title": "Kartu Keluarga", "iconKey": "family", "colorHex": "0xFF2563EB" },
+    { "id": "srv-003", "title": "Surat Nikah", "iconKey": "favorite", "colorHex": "0xFFDC2626" },
+    { "id": "srv-004", "title": "UMKM Desa", "iconKey": "store", "colorHex": "0xFF7C3AED" },
+    { "id": "srv-005", "title": "Kesehatan", "iconKey": "health", "colorHex": "0xFF16A34A" },
+    { "id": "srv-006", "title": "Pendidikan", "iconKey": "school", "colorHex": "0xFFFFB703" },
+    { "id": "srv-007", "title": "Bantuan Sosial", "iconKey": "support", "colorHex": "0xFFEA580C" },
+    { "id": "srv-008", "title": "Agenda Desa", "iconKey": "event", "colorHex": "0xFF0891B2" }
+  ],
+  "officials": [
+    { "id": "off-001", "name": "Bapak Andi Saputra", "role": "Kepala Desa" },
+    { "id": "off-002", "name": "Ibu Rina Lestari", "role": "Sekretaris Desa" },
+    { "id": "off-003", "name": "Bapak Dedi Kurniawan", "role": "Kasi Pelayanan" },
+    { "id": "off-004", "name": "Ibu Maya Sari", "role": "Kaur Keuangan" }
+  ],
+  "announcements": [
+    {
+      "id": "ann-001",
+      "title": "Pelayanan administrasi dibuka pukul 08.00 - 15.00 WIB",
+      "description": "Warga dapat mengajukan surat secara online dan mengambil dokumen setelah diverifikasi aparatur desa."
+    },
+    {
+      "id": "ann-002",
+      "title": "Musyawarah desa pekan ini",
+      "description": "Agenda pembahasan prioritas pembangunan dan digitalisasi data warga."
+    }
+  ],
+  "complaints": [],
+  "surveys": []
+}
